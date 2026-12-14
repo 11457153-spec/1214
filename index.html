@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>華語教學數位工具箱 | Chinese EdTech Hub</title>
+  <!-- 引入 Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 引入 Google Fonts (Noto Sans TC 與 Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- 引入 Lucide Icons 圖示庫 -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* 柔和背景微網格紋理 */
+    .bg-grid-pattern {
+      background-size: 32px 32px;
+      background-image: 
+        linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 bg-grid-pattern text-slate-800 antialiased min-h-screen flex flex-col selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- 背景裝飾柔和光暈 -->
+  <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+    <div class="absolute -top-40 -right-40 w-[28rem] h-[28rem] rounded-full bg-indigo-200/35 blur-3xl"></div>
+    <div class="absolute top-1/3 -left-40 w-[28rem] h-[28rem] rounded-full bg-cyan-200/35 blur-3xl"></div>
+    <div class="absolute bottom-0 right-1/4 w-[28rem] h-[28rem] rounded-full bg-emerald-100/40 blur-3xl"></div>
+  </div>
+
+  <!-- 頂部導覽列 -->
+  <header class="sticky top-0 z-30 backdrop-blur-md bg-white/80 border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-cyan-600 flex items-center justify-center text-white shadow-sm">
+          <i data-lucide="sparkles" class="w-5 h-5"></i>
+        </div>
+        <span class="font-bold text-lg tracking-tight text-slate-900">
+          華語教學數位工具箱
+        </span>
+      </div>
+      <div class="flex items-center gap-2 text-xs sm:text-sm text-slate-500 font-medium bg-slate-100/90 px-3 py-1.5 rounded-full border border-slate-200/60">
+        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span>TCFL EdTech Suite</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主要內容區塊 -->
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 w-full">
+    
+    <!-- Hero 標題區 -->
+    <section class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200/80 text-indigo-700 text-xs sm:text-sm font-medium mb-5 shadow-sm">
+        <i data-lucide="cpu" class="w-4 h-4"></i>
+        <span>AI 賦能 × 數位華語教學整合入口</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight mb-4 leading-tight">
+        華語教學數位工具箱
+      </h1>
+      <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+        整合語法與生詞備課、國教院語料比對、資訊落差任務單設計、視覺圖像生成，以及聲調與漢字筆順練習工具，打造高效互動的現代華語課堂。
+      </p>
+    </section>
+
+    <!-- 七大工具按鈕網格區 (桌面 3 欄、平板 2 欄、手機 1 欄) -->
+    <section aria-label="教學工具列表">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- 1. 華語語法點提示詞生成器 (靛藍 Indigo) -->
+        <a href="https://11457153-spec.github.io/2026121401/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="group relative flex flex-col justify-between bg-white/95 backdrop-blur-sm rounded-2xl p-6 border border-slate-200/90 shadow-sm hover:shadow-xl hover:shadow-indigo-500/15 hover:border-indigo-400 hover:-translate-y-1.5 transition-all duration-300">
+          <div>
+            <div class="flex items-start justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center group-hover:bg-indigo-600 group-hover:text-white transition-colors duration-300">
+                <i data-lucide="book-open-check" class="w-6 h-6"></i>
+              </div>
+              <span class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 group-hover:bg-indigo-50 group-hover:text-indigo-700 transition-colors">
+                開啟工具
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </span>
+            </div>
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-indigo-700 transition-colors mb-2.5">
+              華語語法點提示詞生成器
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              快速建構精準的 AI 教學指令，一鍵產出語法結構解析、情境例句、偏誤分析與課堂練習題。
+            </p>
+          </div>
+          <div class="mt-6 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-medium text-slate-400 group-hover:text-indigo-600 transition-colors">
+            <span>AI 語法備課助手</span>
+            <span>另開新分頁</span>
+          </div>
+        </a>
+
+        <!-- 2. 華語生詞提示詞生成器 (翡翠綠 Emerald) -->
+        <a href="https://11457153-spec.github.io/2026121402/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="group relative flex flex-col justify-between bg-white/95 backdrop-blur-sm rounded-2xl p-6 border border-slate-200/90 shadow-sm hover:shadow-xl hover:shadow-emerald-500/15 hover:border-emerald-400 hover:-translate-y-1.5 transition-all duration-300">
+          <div>
+            <div class="flex items-start justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center group-hover:bg-emerald-600 group-hover:text-white transition-colors duration-300">
+                <i data-lucide="languages" class="w-6 h-6"></i>
+              </div>
+              <span class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 group-hover:bg-emerald-50 group-hover:text-emerald-700 transition-colors">
+                開啟工具
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </span>
+            </div>
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors mb-2.5">
+              華語生詞提示詞生成器
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              針對不同程度學習者生成詞彙教學提示詞，涵蓋詞性搭配、近義詞辨析與多語釋義擴充。
+            </p>
+          </div>
+          <div class="mt-6 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-medium text-slate-400 group-hover:text-emerald-600 transition-colors">
+            <span>詞彙教學設計</span>
+            <span>另開新分頁</span>
+          </div>
+        </a>
+
+        <!-- 3. 國教院比對系統 (琥珀金 Amber) -->
+        <a href="https://coct.naer.edu.tw/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="group relative flex flex-col justify-between bg-white/95 backdrop-blur-sm rounded-2xl p-6 border border-slate-200/90 shadow-sm hover:shadow-xl hover:shadow-amber-500/15 hover:border-amber-400 hover:-translate-y-1.5 transition-all duration-300">
+          <div>
+            <div class="flex items-start justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center group-hover:bg-amber-500 group-hover:text-white transition-colors duration-300">
+                <i data-lucide="file-search-2" class="w-6 h-6"></i>
+              </div>
+              <span class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 group-hover:bg-amber-50 group-hover:text-amber-700 transition-colors">
+                開啟工具
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </span>
+            </div>
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-amber-700 transition-colors mb-2.5">
+              國教院比對系統
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              對照臺灣華語文能力基準（TBCL）詞表與語法點分級，精準檢核文本難度與教材編寫適切性。
+            </p>
+          </div>
+          <div class="mt-6 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-medium text-slate-400 group-hover:text-amber-600 transition-colors">
+            <span>TBCL 分級語料檢索</span>
+            <span>另開新分頁</span>
+          </div>
+        </a>
+
+        <!-- 4. 華語資訊落差工作單生成器 (玫瑰紅 Rose) -->
+        <a href="https://11457153-spec.github.io/2026121403/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="group relative flex flex-col justify-between bg-white/95 backdrop-blur-sm rounded-2xl p-6 border border-slate-200/90 shadow-sm hover:shadow-xl hover:shadow-rose-500/15 hover:border-rose-400 hover:-translate-y-1.5 transition-all duration-300">
+          <div>
+            <div class="flex items-start justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center group-hover:bg-rose-600 group-hover:text-white transition-colors duration-300">
+                <i data-lucide="columns-2" class="w-6 h-6"></i>
+              </div>
+              <span class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 group-hover:bg-rose-50 group-hover:text-rose-700 transition-colors">
+                開啟工具
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </span>
+            </div>
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-rose-700 transition-colors mb-2.5">
+              華語資訊落差工作單生成器
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              自動製作 Student A / B 雙向溝通任務學習單（Information Gap），激發課堂真實口語互動。
+            </p>
+          </div>
+          <div class="mt-6 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-medium text-slate-400 group-hover:text-rose-600 transition-colors">
+            <span>任務型互動學習單</span>
+            <span>另開新分頁</span>
+          </div>
+        </a>
+
+        <!-- 5. 華語語法點圖片生成器 (紫羅蘭 Violet) -->
+        <a href="https://11457153-spec.github.io/2026121404/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="group relative flex flex-col justify-between bg-white/95 backdrop-blur-sm rounded-2xl p-6 border border-slate-200/90 shadow-sm hover:shadow-xl hover:shadow-violet-500/15 hover:border-violet-400 hover:-translate-y-1.5 transition-all duration-300">
+          <div>
+            <div class="flex items-start justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-violet-50 text-violet-600 flex items-center justify-center group-hover:bg-violet-600 group-hover:text-white transition-colors duration-300">
+                <i data-lucide="image-plus" class="w-6 h-6"></i>
+              </div>
+              <span class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 group-hover:bg-violet-50 group-hover:text-violet-700 transition-colors">
+                開啟工具
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </span>
+            </div>
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-violet-700 transition-colors mb-2.5">
+              華語語法點圖片生成器
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              將抽象語法結構轉化為直覺生動的情境圖卡與視覺輔助教材，降低初學者理解門檻。
+            </p>
+          </div>
+          <div class="mt-6 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-medium text-slate-400 group-hover:text-violet-600 transition-colors">
+            <span>情境圖卡視覺化</span>
+            <span>另開新分頁</span>
+          </div>
+        </a>
+
+        <!-- 6. Tone Trace (青色 Cyan) -->
+        <a href="https://11457153-spec.github.io/2026121405/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="group relative flex flex-col justify-between bg-white/95 backdrop-blur-sm rounded-2xl p-6 border border-slate-200/90 shadow-sm hover:shadow-xl hover:shadow-cyan-500/15 hover:border-cyan-400 hover:-translate-y-1.5 transition-all duration-300">
+          <div>
+            <div class="flex items-start justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center group-hover:bg-cyan-600 group-hover:text-white transition-colors duration-300">
+                <i data-lucide="audio-waveform" class="w-6 h-6"></i>
+              </div>
+              <span class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 group-hover:bg-cyan-50 group-hover:text-cyan-700 transition-colors">
+                開啟工具
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </span>
+            </div>
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-cyan-700 transition-colors mb-2.5">
+              Tone Trace
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              即時追蹤與視覺化呈現華語四聲聲調軌跡，幫助學習者精準掌握音高變化與發音矯正。
+            </p>
+          </div>
+          <div class="mt-6 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-medium text-slate-400 group-hover:text-cyan-600 transition-colors">
+            <span>聲調軌跡視覺化</span>
+            <span>另開新分頁</span>
+          </div>
+        </a>
+
+        <!-- 7. Write Flow (珊瑚橘 Orange) -->
+        <a href="https://11457153-spec.github.io/2026121406/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="group relative flex flex-col justify-between bg-white/95 backdrop-blur-sm rounded-2xl p-6 border border-slate-200/90 shadow-sm hover:shadow-xl hover:shadow-orange-500/15 hover:border-orange-400 hover:-translate-y-1.5 transition-all duration-300 md:col-span-2 lg:col-span-1">
+          <div>
+            <div class="flex items-start justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl bg-orange-50 text-orange-600 flex items-center justify-center group-hover:bg-orange-600 group-hover:text-white transition-colors duration-300">
+                <i data-lucide="pen-tool" class="w-6 h-6"></i>
+              </div>
+              <span class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 group-hover:bg-orange-50 group-hover:text-orange-700 transition-colors">
+                開啟工具
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+              </span>
+            </div>
+            <h2 class="text-xl font-bold text-slate-900 group-hover:text-orange-700 transition-colors mb-2.5">
+              Write Flow
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              流暢的漢字筆順引導與互動書寫練習工具，支援動態筆畫演示與即時書寫結構回饋。
+            </p>
+          </div>
+          <div class="mt-6 pt-3.5 border-t border-slate-100 flex items-center justify-between text-xs font-medium text-slate-400 group-hover:text-orange-600 transition-colors">
+            <span>漢字筆順與書寫流</span>
+            <span>另開新分頁</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="border-t border-slate-200/80 bg-white/70 backdrop-blur-sm py-6 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+      <p>© 2026 華語教學數位工具箱 (Chinese EdTech Hub). All rights reserved.</p>
+      <p class="text-xs text-slate-400">點擊任一工具卡片將於新分頁開啟對應應用程式</p>
+    </div>
+  </footer>
+
+  <!-- 初始化圖示 -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
